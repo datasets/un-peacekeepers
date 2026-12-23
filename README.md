@@ -1,11 +1,11 @@
-UN peacekeeping has more than halved. Uniformed personnel peaked at 108,000 in April 2015 and were 45,000 in September 2026, after a fall of 12,000 in the second half of 2025 alone. This dataset has the UN Department of Peace Operations' monthly count of troops, police, staff officers and experts in UN missions since January 2010, by contributing country and by mission, with the number of women.
+UN peacekeeping has more than halved. Uniformed personnel peaked at 108,000 in April 2015 and were 45,000 in October 2026, after a fall of 12,000 in the second half of 2025 alone. This dataset has the UN Department of Peace Operations' monthly count of troops, police, staff officers and experts in UN missions since January 2010, by contributing country and by mission, with the number of women.
 
 ## What stands out
 
-- **Down 59% from the peak.** 107,800 uniformed personnel served in UN missions in April 2015, 61,200 at the end of 2024 and 44,700 in September 2026. Between June and December 2025 numbers fell from 61,300 to 49,300.
-- **Four countries supply more than a third.** In September 2026 India (4,300), Nepal (4,100), Rwanda (4,000) and Bangladesh (4,000) were the largest contributors.
-- **Three missions hold 70%.** The Central African Republic (MINUSCA, 12,400), South Sudan (UNMISS, 10,200) and the DR Congo (MONUSCO, 8,800) together have 70% of all uniformed personnel; Lebanon (UNIFIL) has 7,500.
-- **More women, still few.** Women were 9.7% of uniformed personnel in September 2026 (about 10% through 2025), against 3.0% in January 2010.
+- **Down 58% from the peak.** 107,800 uniformed personnel served in UN missions in April 2015, 61,200 at the end of 2024 and 45,100 in October 2026. Between June and December 2025 numbers fell from 61,300 to 49,300.
+- **Four countries supply more than a third.** In October 2026 India (4,500), Nepal (4,300), Rwanda (4,100) and Bangladesh (3,900) were the largest contributors.
+- **Three missions hold 71%.** The Central African Republic (MINUSCA, 12,500), South Sudan (UNMISS, 10,500) and the DR Congo (MONUSCO, 8,800) together have 71% of all uniformed personnel; Lebanon (UNIFIL) has 7,500.
+- **More women, still few.** Women were 9.8% of uniformed personnel in October 2026 (about 10% through 2025), against 3.0% in January 2010.
 
 ## Data
 
@@ -17,11 +17,11 @@ UN peacekeeping has more than halved. Uniformed personnel peaked at 108,000 in A
 
 - **Uniformed personnel only.** Civilian staff of the missions are not included.
 - **Staff officers are counted separately only from May 2017;** before that they are mostly included with troops (experts on mission also fell slightly that month).
-- **Missions open and close.** Some missions ended in the period (for example MINUSMA in Mali, which withdrew in 2023; a few personnel remained until 2024), so totals by mission are not a like-for-like series.
+- **Missions open and close.** Some missions ended in the period (for example MINUSMA in Mali, which withdrew in 2023; a few hundred personnel remained into 2024), so totals by mission are not a like-for-like series.
 
 ## Source and licence
 
-UN Peace and Security Pillar (Department of Peace Operations), [Historical Uniformed Personnel Contribution](https://data.humdata.org/dataset/76d1790e-1303-4284-a245-e9093419e357) on the Humanitarian Data Exchange, last updated 11 December 2026 and covering to September 2026, retrieved 19 December 2026 (peacekeeping.un.org refuses scripted downloads); the file is archived, gzipped, in `archive/`.
+UN Peace and Security Pillar (Department of Peace Operations), [Historical Uniformed Personnel Contribution](https://data.humdata.org/dataset/76d1790e-1303-4284-a245-e9093419e357) on the Humanitarian Data Exchange, covering to October 2026, retrieved 23 December 2026 (peacekeeping.un.org refuses scripted downloads); the file is archived, gzipped, in `archive/`.
 
 Creative Commons Attribution 3.0 IGO, as stated on HDX. Credit: "Source: United Nations Department of Peace Operations, via the Humanitarian Data Exchange."
 

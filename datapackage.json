@@ -1,7 +1,7 @@
 {
   "name": "un-peacekeepers",
   "title": "UN Peacekeepers by Country and Mission since 2010",
-  "description": "UN peacekeeping has more than halved: uniformed personnel peaked at 108,000 in April 2015 and were 45,000 in September 2026, after a fall of 12,000 in the second half of 2025 alone. Troops, police, staff officers and experts deployed in UN missions each month since January 2010, by contributing country and mission, with the number of women, from the UN Department of Peace Operations.",
+  "description": "UN peacekeeping has more than halved: uniformed personnel peaked at 108,000 in April 2015 and were 45,000 in October 2026, after a fall of 12,000 in the second half of 2025 alone. Troops, police, staff officers and experts deployed in UN missions each month since January 2010, by contributing country and mission, with the number of women, from the UN Department of Peace Operations.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -201,7 +201,7 @@
     {
       "name": "peacekeepers-per-month",
       "title": "UN peacekeeping has more than halved, from 108,000 uniformed personnel in 2015 to 45,000 in 2026",
-      "description": "Uniformed personnel (troops, police, staff officers and experts) deployed in UN missions each month, January 2010 to September 2026. The peak was 107,800 in April 2015; between June and December 2025 numbers fell from 61,300 to 49,300.",
+      "description": "Uniformed personnel (troops, police, staff officers and experts) deployed in UN missions each month, January 2010 to October 2026. The peak was 107,800 in April 2015; between June and December 2025 numbers fell from 61,300 to 49,300.",
       "resourceName": "monthly-totals",
       "specType": "plot",
       "spec": {
